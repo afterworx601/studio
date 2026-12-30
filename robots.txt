@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://afterworx601.github.io/studio/sitemap.xml
